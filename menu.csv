@@ -1,0 +1,13 @@
+food,initial_size,meat,quantity,initial_price,image
+"Egg Rolls","Small","Chicken","1","$0.75","chicken-egg-rolls.png"
+"Egg Rolls","Medium","Chicken","1","$1.50","chicken-egg-rolls.png"
+"Egg Rolls","Large","Chicken","1","$3","chicken-egg-rolls.png"
+"Egg Rolls","Small","Pork","1","$0.75","pork-egg-rolls.png"
+"Egg Rolls","Medium","Pork","1","$1.50","pork-egg-rolls.png"
+"Egg Rolls","Large","Pork","1","$3","pork-egg-rolls.png"
+"Egg Rolls","Small","Beef","1","$1.50","beef-egg-rolls.png"
+"Egg Rolls","Medium","Beef","1","$2.50","beef-egg-rolls.png"
+"Egg Rolls","Large","Beef","1","$5","beef-egg-rolls.png"
+"Egg Rolls","Small","Vegetarian","1","$0.50","vegetarian-egg-rolls.png"
+"Egg Rolls","Medium","Vegetarian","1","$1.00","vegetarian-egg-rolls.png"
+"Egg Rolls","Large","Vegetarian","1","$2.50","vegetarian-egg-rolls.png"
